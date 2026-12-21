@@ -169,7 +169,7 @@ class FLClient(Client):
         """
 
 
-class RLAgent:
+class RLClient(Client):
     """환경과 상호작용하며 보상으로 학습하는 간단한 강화학습 에이전트입니다.
 
     Attributes:
@@ -246,7 +246,7 @@ class RLAgent:
         """
 
 
-class LLMAgent:
+class LLMClient(Client):
     """언어 모델로 작업을 수행하고, 필요하면 도구를 호출하는 에이전트입니다.
 
     Attributes:
