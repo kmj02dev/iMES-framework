@@ -69,3 +69,9 @@ class Client:
             >>> client.predict([[0.3, 0.4]])
             [1]
         """
+
+class FLClient:
+    pass
+
+class Agent:
+    pass
